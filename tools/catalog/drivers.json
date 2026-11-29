@@ -451,6 +451,7 @@
       "usb_serial"
     ],
     "j81": [
+      "accelerometer",
       "audio_output",
       "backlight",
       "battery",
@@ -458,6 +459,7 @@
       "bluetooth_input",
       "buttons",
       "charging",
+      "gyroscope",
       "storage_read",
       "storage_write",
       "touch",
@@ -466,6 +468,7 @@
       "wifi"
     ],
     "j82": [
+      "accelerometer",
       "audio_output",
       "backlight",
       "battery",
@@ -473,6 +476,7 @@
       "bluetooth_input",
       "buttons",
       "charging",
+      "gyroscope",
       "storage_read",
       "storage_write",
       "touch",

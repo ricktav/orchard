@@ -9,6 +9,16 @@ releasing, rename that section to the version (`## [0.3.0] - YYYY-MM-DD`). The
 release workflow uses that section as the GitHub release notes and fails if it
 is missing or empty.
 
+## Unreleased
+
+### Devices
+
+- iPad Air 2 (J81, J82): the accelerometer and gyroscope sit behind the M8
+  motion coprocessor, which the kernel's apple-oscar driver now also powers
+  and boots, with its firmware from the restore image (a new recipe output,
+  `lib/firmware/apple/t7001-oscar.bin`). Untested on a device; needs the
+  kernel from OrchardLinux/linux with the M8 support.
+
 ## [0.3.13] - 2026-11-29
 
 ### Devices
